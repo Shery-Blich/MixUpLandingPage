@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Environment variables (Crucial for Firebase/API keys)
+.env
+.env.local
+.env.*.local
+
+# TypeScript/Build outputs
+dist/
+build/
+*.tsbuildinfo
+
+# Firebase specific
+.firebase/
+firebase-debug.log
+firebase-debug.log.*
+.runtimeconfig.json
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

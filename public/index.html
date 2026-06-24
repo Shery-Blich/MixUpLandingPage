@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>MixUp! - Color Mixing Puzzle & Management Roguelite</title>
+  <meta name="description" content="MixUp! is a fast-paced color mixing puzzle and management roguelite. Enter the unique, black and white world of Malben. Restore color to this monochrome reality.">
+  <meta name="keywords" content="MixUp, MixUp!, Malben, color kitchen, color mixing, management, roguelite, indie game, color puzzle, restaurant style, couch co-op">
+  <meta name="author" content="Shery Blich">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="MixUp! - Color Mixing Puzzle & Management Roguelite">
+  <meta property="og:description" content="MixUp! is a fast-paced color mixing puzzle and management roguelite. Enter the unique, black and white world of Malben. Restore color to this monochrome reality.">
+  <meta property="og:image" content="/assets/banner.png">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Decorative Glowing Blobs -->
+  <div class="blob blob-purple"></div>
+  <div class="blob blob-green"></div>
+  <div class="blob blob-orange"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo-area" data-link-key="logoLink">
+        <img src="/assets/logo.png" alt="MixUp Logo" class="nav-logo" id="nav-logo-img">
+        <span class="logo-text">Mix<span class="text-highlight">Up</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#about" class="nav-link" data-link-key="navAbout">About</a>
+        <a href="#gameplay" class="nav-link" data-link-key="navGameplay">Gameplay</a>
+        <a href="#features" class="nav-link" data-link-key="navFeatures">Features</a>
+        <a href="#media" class="nav-link" data-link-key="navGallery">Gallery</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="#download" class="btn btn-secondary nav-btn" id="nav-cta-download" data-link-key="playFree">Play Free <i class="fa-solid fa-play"></i></a>
+      </div>
+      <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Toggle Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+    
+    <!-- Mobile Dropdown Navigation -->
+    <div class="mobile-nav" id="mobile-nav">
+      <a href="#about" class="mobile-nav-link" data-link-key="navAbout">About</a>
+      <a href="#gameplay" class="mobile-nav-link" data-link-key="navGameplay">Gameplay</a>
+      <a href="#features" class="mobile-nav-link" data-link-key="navFeatures">Features</a>
+      <a href="#media" class="mobile-nav-link" data-link-key="navGallery">Gallery</a>
+      <a href="#download" class="btn btn-primary mobile-cta" data-link-key="playFree">Play Free <i class="fa-solid fa-play"></i></a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="hero">
+    <div class="hero-container">
+      <div class="hero-text-content">
+        <span class="game-tagline">🎨 COLOR MIXING PUZZLE & MANAGEMENT ROGUELITE</span>
+        <h1 class="hero-title">MixUp! <span class="gradient-text">Color Mixing Roguelite</span></h1>
+        <div class="hero-description">
+          <p>
+            <strong>MixUp!</strong> is a fast-paced color mixing puzzle and management roguelite. Enter the unique, black and white world of <strong>"Malben."</strong> As a Visionary Painter, your life mission is to restore color to this monochrome reality, one customer, one day, one city at a time.
+          </p>
+        </div>
+        <div class="hero-buttons" style="margin-top: 25px;">
+          <a href="https://sheryb.itch.io/mixup" target="_blank" class="btn btn-primary btn-large" id="hero-btn-play" data-link-key="itchIoDownload">
+            <i class="fa-solid fa-download"></i> Get It on Itch.io
+          </a>
+          <a href="#gameplay" class="btn btn-outline btn-large" id="hero-btn-learn" data-link-key="learnMore">
+            Learn More <i class="fa-solid fa-arrow-down"></i>
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="game-banner-wrapper">
+          <img src="/assets/banner.png" alt="MixUp Gameplay Banner" class="hero-banner-img" id="hero-banner-image">
+          <div class="banner-pulse"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-section" id="about">
+    <div class="section-container">
+      <div class="grid-2-col">
+        <div class="visual-card">
+          <img src="/assets/gameplay.gif" alt="Gameplay demo in MixUp" class="gif-display" id="about-gif">
+          <div class="glow-underlay purple-glow"></div>
+        </div>
+        <div class="text-card">
+          <h2 class="section-subtitle">ABOUT THE GAME</h2>
+          <h3 class="section-title">Master the Color-Mixing Chaos</h3>
+          <p class="section-paragraph">
+            Step into a high-intensity paint kitchen where you must satisfy demanding customer orders with precision-blended color recipes. Grab base colors from dye vats, combine them at mixing vats, and deliver the perfect hue before customer timers run dry.
+          </p>
+          <p class="section-paragraph">
+            But watch your step! Walking while carrying paint dynamically coats the floor grid beneath your feet. Move over matching tiles for a speed boost, or step on contrasting colors to suffer a slowdown debuff. Adapt to the chaos, purchase upgrades, and survive consecutive days of escalating difficulty.
+          </p>
+          <div class="stat-boxes">
+            <div class="stat-box">
+              <span class="stat-num">10K+</span>
+              <span class="stat-label">Color Palettes</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num">150K+</span>
+              <span class="stat-label">Possible Colors</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num">Daily</span>
+              <span class="stat-label">Difficulty Scaling</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gameplay Showcase Section -->
+  <section class="gameplay-section" id="gameplay">
+    <div class="section-container text-center">
+      <span class="section-tag">PREVIEW THE ACTION</span>
+      <h2 class="section-title">See MixUp In Action</h2>
+      <p class="section-desc-center">Check out our official trailer showcasing the color-mixing arcade action!</p>
+      
+      <div class="gameplay-video-container-centered">
+        <div class="video-window">
+          <div class="window-header">
+            <span class="window-dot red"></span>
+            <span class="window-dot yellow"></span>
+            <span class="window-dot green"></span>
+            <span class="window-title">gameplay_trailer.mp4</span>
+          </div>
+          <div class="video-wrapper">
+            <iframe src="https://www.youtube.com/embed/CxFEdsgFFL8" title="MixUp! - Official Gameplay Trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+        <div class="glow-underlay purple-glow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features-section" id="features">
+    <div class="section-container">
+      <div class="text-center">
+        <span class="section-tag">GAME FEATURES</span>
+        <h2 class="section-title">Why You'll Love MixUp</h2>
+      </div>
+      
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="feature-card" id="feat-1">
+          <div class="feature-icon-wrapper purple-bg">
+            <i class="fa-solid fa-users"></i>
+          </div>
+          <h3 class="feature-card-title">Have Fun with Friends!</h3>
+          <p class="feature-card-desc">Play local couch co-op using controller or keyboard to coordinate and conquer the color kitchen together!</p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-card" id="feat-2">
+          <div class="feature-icon-wrapper green-bg">
+            <i class="fa-solid fa-palette"></i>
+          </div>
+          <h3 class="feature-card-title">Intuitive Learning</h3>
+          <p class="feature-card-desc">Master color theory dynamically through action as you mix paints across multiple color spaces.</p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-card" id="feat-3">
+          <div class="feature-icon-wrapper orange-bg">
+            <i class="fa-solid fa-shoe-prints"></i>
+          </div>
+          <h3 class="feature-card-title">Spatial Strategy</h3>
+          <p class="feature-card-desc">Plan your path carefully as the floor shifts dynamically beneath your feet and the pressure rises.</p>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="feature-card" id="feat-4">
+          <div class="feature-icon-wrapper blue-bg">
+            <i class="fa-solid fa-stopwatch"></i>
+          </div>
+          <h3 class="feature-card-title">Stress Management</h3>
+          <p class="feature-card-desc">Test how fast you can think and adapt when customer orders flood in and the timers are ticking down!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery / Media Section -->
+  <section class="media-section" id="media">
+    <div class="section-container">
+      <div class="text-center">
+        <span class="section-tag">SCREENSHOTS & GIFS</span>
+        <h2 class="section-title">Visual Showcase</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="/assets/banner.png" alt="MixUp YouTube Banner Artwork" id="gallery-img-1">
+          <div class="gallery-overlay">
+            <h4>Banner Artwork</h4>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="/assets/gameplay.gif" alt="Dynamic Gameplay Splatter Match" id="gallery-img-2">
+          <div class="gallery-overlay">
+            <h4>Color Mixing Action</h4>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="/assets/ui_navigation.gif" alt="UI Menu and Navigation Design" id="gallery-img-3">
+          <div class="gallery-overlay">
+            <h4>User Interface & Levels</h4>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="/assets/itch_banner.gif" alt="Itch.io Promo Animation" id="gallery-img-4">
+          <div class="gallery-overlay">
+            <h4>Official Promo Banner</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download CTA Section -->
+  <section class="download-section" id="download">
+    <div class="section-container">
+      <div class="download-card">
+        <div class="download-grid">
+          <div class="download-text-side">
+            <img src="/assets/logo_itch_v2.png" alt="MixUp Large Logo" class="download-logo" id="download-logo-img">
+            <h2>Ready to Mix it Up?</h2>
+            <p>Fulfill demanding customer orders, manage strict timers, navigate ever-changing paint-coated floors, and master the mixing rush today!</p>
+            <div class="download-action-buttons">
+              <a href="https://sheryb.itch.io/mixup" target="_blank" class="btn btn-primary btn-glow" id="cta-btn-itch" data-link-key="itchIoDownload">
+                <i class="fa-brands fa-itch-io"></i> Download on Itch.io
+              </a>
+              <a href="#" class="btn btn-outline" id="cta-btn-browser" data-link-key="playDemo">
+                <i class="fa-solid fa-gamepad"></i> Play Demo
+              </a>
+            </div>
+          </div>
+          <div class="download-visual-side">
+            <img src="/assets/itch_banner.gif" alt="MixUp Itch Banner" class="download-banner-gif" id="download-banner-gif-img">
+          </div>
+        </div>
+        <div class="download-glow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="section-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="logo-area" data-link-key="logoLink">
+            <img src="/assets/logo.png" alt="MixUp Logo" class="nav-logo" id="footer-logo-img">
+            <span class="logo-text">Mix<span class="text-highlight">Up</span></span>
+          </a>
+          <p>Mix paints across multiple color spaces and survive high-stress kitchen chaos in this fast-paced arcade action game.</p>
+        </div>
+        <div class="footer-links-group">
+          <h4>Navigation</h4>
+          <a href="#about" data-link-key="navAbout">About</a>
+          <a href="#gameplay" data-link-key="navGameplay">Gameplay</a>
+          <a href="#features" data-link-key="navFeatures">Features</a>
+          <a href="#media" data-link-key="navGallery">Gallery</a>
+        </div>
+        <div class="footer-links-group">
+          <h4>Support</h4>
+          <a href="#" data-link-key="supportJoinCommunity">Join Community</a>
+          <a href="#" data-link-key="supportPressKit">Press Kit</a>
+        </div>
+        <div class="footer-links-group">
+          <h4>Connect</h4>
+          <div class="social-icons">
+            <a href="#" aria-label="Twitter" data-link-key="socialTwitter"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" aria-label="Discord" data-link-key="socialDiscord"><i class="fa-brands fa-discord"></i></a>
+            <a href="#" aria-label="Youtube" data-link-key="socialYoutube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" aria-label="Itch.io" data-link-key="socialItchIo"><i class="fa-brands fa-itch-io"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 MixUp!. Created by Shery Blich. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script for interactivity (Mobile Menu, Scroll Effect, Splat Sounds) -->
+  <script src="script.js"></script>
+</body>
+</html>
